@@ -1,0 +1,14 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int n,sum=0;
+    cout << "Enter value of n: ";
+    cin >> n;
+
+    for(int i = 1 ; i<=n ; i++) {
+        sum = sum + i;
+    }
+    cout << "Sum of n number = " << sum;
+    return 0;
+}
